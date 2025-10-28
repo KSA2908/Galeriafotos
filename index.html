@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mi Galería</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>El mundo desde mi punto de vista</h1>
+    <p class="subtitle">Mis fotos — momentos, paisajes, detalles y personas</p>
+  </header>
+
+  <main>
+    <section id="gallery" class="gallery">
+      <!-- Ejemplo: cambia src y alt según tus fotos -->
+      <figure class="photo">
+        <img src="fotos/Amanecer.jpg" alt="Descripción de la foto 1" loading="lazy">
+        <figcaption>Amanecer en la ciudad del Cusco</figcaption>
+      </figure>
+
+      <figure class="photo">
+        <img src="fotos/Chicón.jpg" alt="Descripción de la foto 2" loading="lazy">
+        <figcaption>Nevado Chicón desde el mirador Raqchi</figcaption>
+      </figure>
+
+      <figure class="photo">
+        <img src="fotos/Montañas.jpg" alt="Descripción de la foto 2" loading="lazy">
+        <figcaption>Cañon del Apurimac</figcaption>
+      </figure>
+
+      <figure class="photo">
+        <img src="fotos/ladybug3.jpg" alt="Descripción de la foto 2" loading="lazy">
+        <figcaption>Una mariquita de Taray</figcaption>
+      </figure>
+
+      <figure class="photo">
+        <img src="fotos/Tabernash2.jpg" alt="Descripción de la foto 2" loading="lazy">
+        <figcaption>Tabernash</figcaption>
+      </figure>
+
+      <figure class="photo">
+        <img src="fotos/Acuaducto.jpg" alt="Descripción de la foto 2" loading="lazy">
+        <figcaption>Acueducto colonial de San Blas</figcaption>
+      </figure>
+
+      <figure class="photo">
+        <img src="fotos/Pansol.jpg" alt="Descripción de la foto 2" loading="lazy">
+        <figcaption>Mi papá camino a la cima</figcaption>
+      </figure>
+
+      <figure class="photo">
+        <img src="fotos/Mutter.jpg" alt="Descripción de la foto 2" loading="lazy">
+        <figcaption>Mi mamá siendo feliz</figcaption>
+      </figure>
+
+      <figure class="photo">
+        <img src="fotos/Bandera.jpg" alt="Descripción de la foto 2" loading="lazy">
+        <figcaption>Un peruano orgulloso</figcaption>
+      </figure>
+
+      <figure class="photo">
+        <img src="fotos/Memoria.jpg" alt="Descripción de la foto 2" loading="lazy">
+        <figcaption>Protesta contra la corrupción</figcaption>
+      </figure>
+
+      <figure class="photo">
+        <img src="fotos/Sin salida.jpg" alt="Descripción de la foto 2" loading="lazy">
+        <figcaption>Cómo se sentía Cusco cuando prohibieron la marcha</figcaption>
+      </figure>
+
+      <!-- añade más <figure> según necesites -->
+    </section>
+  </main>
+
+  <!-- Lightbox / modal simple -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+    <button class="lb-close" aria-label="Cerrar">&times;</button>
+    <img src="" alt="">
+    <p class="lb-caption"></p>
+  </div>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> — Krista Diaz Mena </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
